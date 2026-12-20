@@ -7,7 +7,7 @@ import {
   addToCart,
   incrementQuantity,
   decrementQuantity
-} from './CartSlice';
+} from "./CartSlice";
 
 import { toast, ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';

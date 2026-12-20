@@ -3,12 +3,12 @@ import './NonVeg.css';
 
 import { useDispatch, useSelector } from 'react-redux';
 
-import {
+import{
   addToCart,
   incrementQuantity,
-  decrementQuantity
-} from './CartSlice';
-
+  decrementQuantity,
+}
+ from "./CartSlice";
 import { toast, ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 
