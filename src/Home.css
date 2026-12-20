@@ -1,0 +1,140 @@
+
+/* HOME PAGE */
+.home-container {
+  min-height: calc(100vh - 85px);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 60px 8%;
+  box-sizing: border-box;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(248, 245, 233, 0.97) 0%,
+      rgba(248, 245, 233, 0.88) 45%,
+      rgba(248, 245, 233, 0.15) 100%
+    ),
+    url("https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=2000&q=90");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* CONTENT */
+.home-content {
+  max-width: 650px;
+  color: #35442b;
+  animation: fadeIn 1s ease;
+}
+
+/* WELCOME TAG */
+.home-tag {
+  display: inline-block;
+  background: #e9eddf;
+  color: #657747;
+  padding: 12px 23px;
+  border: 1px solid #cbd3b9;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+}
+
+/* HEADING */
+.home-content h1 {
+  font-size: clamp(38px, 5vw, 65px);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin: 0 0 25px;
+  color: #35442b;
+}
+
+.home-content h1 span {
+  color: #758851;
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+
+/* DESCRIPTION */
+.home-content p {
+  max-width: 550px;
+  font-size: 18px;
+  line-height: 1.9;
+  color: #666b57;
+  margin-bottom: 35px;
+}
+
+/* BUTTON */
+.home-btn {
+  padding: 16px 35px;
+  border: 2px solid #657747;
+  border-radius: 35px;
+  background: #657747;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 18px rgba(101, 119, 71, 0.2);
+}
+
+.home-btn:hover {
+  background: #f8f5e9;
+  color: #657747;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(101, 119, 71, 0.2);
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+  .home-container {
+    min-height: 80vh;
+    padding: 45px 7%;
+  }
+
+  .home-content h1 {
+    font-size: 43px;
+  }
+
+  .home-content p {
+    font-size: 16px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .home-container {
+    min-height: 75vh;
+    padding: 35px 6%;
+  }
+
+  .home-content h1 {
+    font-size: 35px;
+  }
+
+  .home-content p {
+    font-size: 15px;
+  }
+
+  .home-btn {
+    padding: 13px 27px;
+    font-size: 15px;
+  }
+}
