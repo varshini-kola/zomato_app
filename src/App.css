@@ -1,118 +1,191 @@
+/* Main App */
 
-/* Main Navbar */
-.auriva-navbar {
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app-container {
+  min-height: 100vh;
+  background-color: #f8f7ed;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+
+.navbar {
   width: 100%;
   min-height: 85px;
   padding: 15px 45px;
+
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: #fdfcf7;
-  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
-  box-sizing: border-box;
+
+  background-color: #fffef7;
+
+  box-shadow: 0 3px 12px rgba(55, 75, 38, 0.12);
+
   position: sticky;
   top: 0;
   z-index: 1000;
 }
 
 /* Logo */
-.auriva-logo {
-  color: #596b35;
+
+.logo {
+  color: #526b38;
   font-size: 30px;
-  font-weight: 800;
+  font-weight: bold;
   letter-spacing: 2px;
-  margin: 0;
   cursor: pointer;
 }
 
 /* Navigation Links */
-.auriva-links {
+
+.nav-links {
   display: flex;
   align-items: center;
   gap: 30px;
-  flex-wrap: wrap;
 }
 
-/* Individual Links */
-.auriva-links a {
+.nav-links a {
   text-decoration: none;
-  color: #333b29;
+  color: #465c32;
+
   font-size: 16px;
   font-weight: 600;
+
+  padding: 10px 5px;
+
   transition: all 0.3s ease;
   position: relative;
-  white-space: nowrap;
 }
 
 /* Hover Effect */
-.auriva-links a:hover {
-  color: #84964b;
-  transform: translateY(-2px);
+
+.nav-links a:hover {
+  color: #849b5a;
 }
 
-/* Underline Animation */
-.auriva-links a::after {
+.nav-links a::after {
   content: "";
   position: absolute;
+
   width: 0;
   height: 2px;
-  background: #84964b;
+
+  bottom: 3px;
   left: 0;
-  bottom: -7px;
+
+  background-color: #849b5a;
+
   transition: width 0.3s ease;
 }
 
-.auriva-links a:hover::after {
+.nav-links a:hover::after {
   width: 100%;
 }
 
 /* Cart Link */
-.auriva-links .cart-link {
-  background: #65783e;
-  color: white;
-  padding: 11px 20px;
+
+.nav-links .cart-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  background-color: #586f3b;
+  color: #fffef7;
+
+  padding: 11px 18px;
   border-radius: 25px;
+
   transition: 0.3s ease;
 }
 
-.auriva-links .cart-link:hover {
-  background: #43542a;
+.nav-links .cart-link:hover {
+  background-color: #3e5229;
   color: white;
-  transform: scale(1.05);
+  transform: translateY(-2px);
 }
 
-.auriva-links .cart-link::after {
+.nav-links .cart-link::after {
   display: none;
 }
 
-/* Responsive Design */
-@media (max-width: 768px) {
-  .auriva-navbar {
-    flex-direction: column;
-    gap: 18px;
-    padding: 18px;
-  }
+/* Cart Count */
 
-  .auriva-logo {
-    font-size: 25px;
-  }
+.cart-count {
+  background-color: #fffef7;
+  color: #526b38;
 
-  .auriva-links {
-    justify-content: center;
-    gap: 18px;
-  }
+  min-width: 22px;
+  height: 22px;
 
-  .auriva-links a {
-    font-size: 14px;
-  }
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  font-size: 12px;
+  font-weight: bold;
 }
 
-@media (max-width: 450px) {
-  .auriva-links {
-    gap: 14px;
+/* Page Content */
+
+.page-content {
+  width: 100%;
+  min-height: calc(100vh - 85px);
+}
+
+/* Page Not Found */
+
+.not-found {
+  text-align: center;
+  padding: 50px;
+  color: #526b38;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 18px;
+    padding: 18px 15px;
   }
 
-  .auriva-links a {
+  .logo {
+    font-size: 26px;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .nav-links {
+    gap: 10px;
+  }
+
+  .nav-links a {
     font-size: 13px;
   }
+
+  .nav-links .cart-link {
+    padding: 9px 12px;
+  }
+
 }

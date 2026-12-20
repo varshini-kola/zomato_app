@@ -1,6 +1,6 @@
-
 import React from 'react';
-import './Nonveg.css';
+import './NonVeg.css';
+
 import { useDispatch, useSelector } from 'react-redux';
 
 import {
@@ -12,9 +12,10 @@ import {
 import { toast, ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 
-function Nonveg() {
+function NonVeg() {
 
   const dispatch = useDispatch();
+
   const cartItems = useSelector((state) => state.cart || []);
 
   const nonvegItems = [
@@ -204,6 +205,8 @@ function Nonveg() {
         autoClose={2000}
       />
 
+      <h1 className="nonveg-heading">Non-Veg Special Menu</h1>
+
       <div className="nonveg-grid">
 
         {nonvegItems.map((item) => {
@@ -215,7 +218,10 @@ function Nonveg() {
           return (
             <div className="nonveg-card" key={item.id}>
 
-              <img src={item.image} alt={item.name} />
+              <img
+                src={item.image}
+                alt={item.name}
+              />
 
               <div className="nonveg-info">
 
@@ -239,7 +245,7 @@ function Nonveg() {
                   onClick={() => {
                     dispatch(addToCart(item));
                     toast.success(
-                      `Product ${item.name} added to cart successfully!`
+                      `${item.name} added to cart successfully!`
                     );
                   }}
                 >
@@ -270,7 +276,6 @@ function Nonveg() {
 
             </div>
           );
-
         })}
 
       </div>
@@ -279,4 +284,4 @@ function Nonveg() {
   );
 }
 
-export default Nonveg;
+export default NonVeg;

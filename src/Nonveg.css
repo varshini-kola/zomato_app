@@ -1,209 +1,130 @@
-
-/* Main Non-Veg Container */
 .nonveg-container {
   min-height: 100vh;
-  padding: 35px 5%;
-  background-color: #F8F7F0;
-  font-family: 'Poppins', sans-serif;
+  padding: 35px;
+  background-color: #f8f7ed;
 }
 
-/* Food Grid */
+.nonveg-heading {
+  text-align: center;
+  color: #465c32;
+  font-size: 32px;
+  margin-bottom: 35px;
+  font-weight: 700;
+}
+
 .nonveg-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 30px;
-  max-width: 1400px;
-  margin: auto;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 28px;
 }
 
-/* Food Card */
 .nonveg-card {
-  background: #FFFDF5;
-  border: 1px solid #E3E5D5;
-  border-radius: 18px;
+  background-color: #fffef7;
+  border-radius: 15px;
   overflow: hidden;
-  box-shadow: 0 5px 18px rgba(65, 75, 38, 0.10);
-  transition: all 0.3s ease;
-  display: flex;
-  flex-direction: column;
+  border: 1px solid #dce2cf;
+  box-shadow: 0 4px 12px rgba(55, 75, 38, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .nonveg-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 12px 28px rgba(65, 75, 38, 0.18);
-  border-color: #78864B;
+  transform: translateY(-7px);
+  box-shadow: 0 8px 20px rgba(55, 75, 38, 0.2);
 }
 
-/* Food Image */
 .nonveg-card img {
   width: 100%;
-  height: 205px;
+  height: 190px;
   object-fit: cover;
-  transition: transform 0.4s ease;
 }
 
-.nonveg-card:hover img {
-  transform: scale(1.04);
-}
-
-/* Food Information */
 .nonveg-info {
-  padding: 18px 20px;
-  flex-grow: 1;
+  padding: 16px;
 }
 
 .nonveg-info h3 {
-  color: #46532D;
+  color: #40552e;
   font-size: 21px;
-  font-weight: 700;
-  margin: 0 0 10px;
+  margin-bottom: 8px;
 }
 
-/* Category */
 .nonveg-category {
   display: inline-block;
-  background: #E8EBD9;
-  color: #65733D;
-  padding: 6px 13px;
+  background-color: #e8edda;
+  color: #526a3b;
+  padding: 5px 12px;
   border-radius: 20px;
   font-size: 12px;
   font-weight: 600;
-  margin-bottom: 12px;
 }
 
-/* Description */
 .nonveg-info p {
-  color: #77796A;
-  font-size: 13px;
-  line-height: 1.6;
-  margin: 8px 0 15px;
-  min-height: 42px;
-}
-
-/* Price Section */
-.nonveg-bottom {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-top: 1px solid #E9E9DE;
-  padding-top: 12px;
+  color: #77776c;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 12px 0;
 }
 
 .nonveg-bottom h2 {
-  color: #596B35;
+  color: #536c37;
   font-size: 23px;
-  font-weight: 700;
-  margin: 0;
 }
 
-/* Action Section */
 .nonveg-actions {
-  padding: 0 20px 20px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
+  padding: 0 16px 18px;
 }
 
-/* Add to Cart Button */
-.nonveg-actions > button {
-  flex: 1;
-  background: #667744;
-  color: #FFFDF5;
+.nonveg-actions button {
+  background-color: #586f3b;
+  color: #fffef7;
   border: none;
-  padding: 11px 15px;
-  border-radius: 9px;
+  border-radius: 7px;
+  padding: 10px 16px;
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: 0.3s;
 }
 
-.nonveg-actions > button:hover {
-  background: #46552D;
-  transform: scale(1.03);
+.nonveg-actions button:hover {
+  background-color: #3e5229;
 }
 
-/* Quantity Controls */
 .quantity-controls {
   display: flex;
   align-items: center;
-  gap: 12px;
-  background: #EEF0E4;
-  padding: 5px 9px;
-  border-radius: 10px;
+  gap: 15px;
+  margin-top: 12px;
 }
 
 .quantity-controls button {
-  width: 30px;
-  height: 30px;
-  background: #667744;
-  color: white;
-  border: none;
-  border-radius: 7px;
+  width: 32px;
+  height: 32px;
+  padding: 0;
   font-size: 20px;
-  cursor: pointer;
-  transition: 0.3s ease;
-}
-
-.quantity-controls button:hover {
-  background: #46552D;
 }
 
 .quantity-controls span {
-  color: #46532D;
-  font-size: 16px;
-  font-weight: 700;
-  min-width: 15px;
-  text-align: center;
+  color: #40552e;
+  font-size: 17px;
+  font-weight: bold;
 }
 
-/* Toast Notification */
-.Toastify__toast {
-  border-radius: 12px !important;
-  font-family: 'Poppins', sans-serif !important;
-}
-
-.Toastify__toast--success {
-  background: #667744 !important;
-  color: #FFFDF5 !important;
-}
-
-/* Responsive Design */
-@media (max-width: 768px) {
+@media (max-width: 600px) {
   .nonveg-container {
-    padding: 25px 4%;
+    padding: 18px;
+  }
+
+  .nonveg-heading {
+    font-size: 25px;
   }
 
   .nonveg-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     gap: 15px;
   }
 
   .nonveg-card img {
-    height: 155px;
-  }
-
-  .nonveg-info {
-    padding: 13px;
-  }
-
-  .nonveg-info h3 {
-    font-size: 17px;
-  }
-
-  .nonveg-actions {
-    padding: 0 12px 15px;
-    flex-wrap: wrap;
-  }
-}
-
-@media (max-width: 480px) {
-  .nonveg-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .nonveg-card img {
-    height: 210px;
+    height: 145px;
   }
 }
